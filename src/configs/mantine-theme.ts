@@ -11,6 +11,7 @@ import type {
     DefaultMantineColor,
     DefaultMantineSize,
     MantineColorsTuple,
+    ScrollAreaProps,
 } from '@mantine/core'
 
 type ExtendedCustomColors = 'brand' | DefaultMantineColor
@@ -66,6 +67,11 @@ const mantineTheme = createTheme({
             classNames: { root: 'font-(--mantine-font-weight-regular)' },
         }),
         Container: Container.extend({ defaultProps: { strategy: 'grid' } }),
+        ScrollArea: {
+            defaultProps: {
+                scrollFade: true,
+            } satisfies Partial<ScrollAreaProps>,
+        },
         Switch: Switch.extend({ defaultProps: { withThumbIndicator: false } }),
     },
     fontFamily: `'HarmonyOS Sans SC', ${DEFAULT_THEME.fontFamily}`,
