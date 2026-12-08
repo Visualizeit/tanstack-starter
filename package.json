@@ -10,8 +10,8 @@
         "start": "node .output/server/index.mjs",
         "knip": "knip",
         "typecheck": "tsc --noEmit",
-        "check": "vp check",
-        "fix": "vp check --fix",
+        "check": "vp check --continue-on-error",
+        "fix": "vp check --fix --continue-on-error",
         "staged": "vp staged"
     },
     "dependencies": {
